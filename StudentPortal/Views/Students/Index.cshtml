@@ -1,0 +1,27 @@
+﻿@model IEnumerable<StudentPortal.Models.Student>
+
+<h2>Student List</h2>
+
+<a asp-action="Create">Add New Student</a>
+
+<table border="1" width="100%">
+    <tr>
+        <th>Name</th>
+        <th>Degree</th>
+        <th>Semester</th>
+        <th>Actions</th>
+    </tr>
+
+    @foreach (var s in Model)
+    {
+        <tr>
+            <td>@s.FullName</td>
+            <td>@s.DegreeProgram</td>
+            <td>@s.Semester</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@s.Id">Edit</a> |
+                <a asp-action="Delete" asp-route-id="@s.Id">Delete</a>
+            </td>
+        </tr>
+    }
+</table>

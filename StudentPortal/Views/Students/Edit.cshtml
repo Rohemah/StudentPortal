@@ -1,0 +1,13 @@
+﻿@model StudentPortal.Models.Student
+
+<h2>Update Student</h2>
+
+<form asp-action="Edit">
+    <input type="hidden" asp-for="Id" />
+
+    <input asp-for="FullName" /><br />
+    <input asp-for="DegreeProgram" /><br />
+    <input asp-for="Semester" /><br />
+
+    <button type="submit">Update</button>
+</form>
